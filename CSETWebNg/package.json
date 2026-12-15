@@ -75,7 +75,7 @@
     "zone.js": "^0.15.1"
   },
   "devDependencies": {
-    "@angular/build": "^20.3.18",
+    "@angular/build": "^22.3.1",
     "@electron/packager": "^19.0.1",
     "@tailwindcss/postcss": "^4.1.18",
     "autoprefixer": "^10.4.23",
