@@ -19,11 +19,11 @@
   },
   "dependencies": {
     "@angular-devkit/schematics": "^20.3.18",
-    "@angular-eslint/schematics": "^20.7.0",
+    "@angular-eslint/schematics": "^22.8.0",
     "@angular-slider/ngx-slider": "^20.0.0",
     "@angular/animations": "^20.3.17",
     "@angular/cdk": "^20.2.14",
-    "@angular/cli": "^20.3.18",
+    "@angular/cli": "^22.3.2",
     "@angular/common": "^20.3.17",
     "@angular/compiler": "^20.3.17",
     "@angular/compiler-cli": "^20.3.17",
@@ -75,7 +75,7 @@
     "zone.js": "^0.15.1"
   },
   "devDependencies": {
-    "@angular/build": "^20.3.18",
+    "@angular/build": "^22.3.2",
     "@electron/packager": "^19.0.1",
     "@tailwindcss/postcss": "^4.1.18",
     "autoprefixer": "^10.4.23",
